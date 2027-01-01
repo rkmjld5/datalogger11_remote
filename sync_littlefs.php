@@ -1,4 +1,3 @@
-
 <?php
 // DATALOGGER11_REMOTE - LittleFS historical CSV synchronization
 
